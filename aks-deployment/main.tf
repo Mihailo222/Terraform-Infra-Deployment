@@ -457,7 +457,7 @@ resource "azurerm_kubernetes_cluster_node_pool" "additional_node_pool" {
     "dedicated=nondefault:NoSchedule"
   ]
 
-  temporary_name_for_rotation = "nondefaulttmp"
+  temporary_name_for_rotation = "nondeftmp" # mandatory if you need to change anything n=on existing np, bc azure rm is going to create new np while changing  existing and move all workloads to new one
 
 
 }
