@@ -446,6 +446,17 @@ resource "azurerm_kubernetes_cluster_node_pool" "additional_node_pool" {
   node_count            = 2
   #default mode for this node - user node
 
+
+  # LABELS
+  node_labels = {
+    workload = "nondefault"
+  }
+
+  # TAINTS
+  node_taints = [
+    "dedicated=nondefault:NoSchedule"
+  ]
+
 }
 
 
