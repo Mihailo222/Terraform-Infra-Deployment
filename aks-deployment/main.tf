@@ -457,6 +457,9 @@ resource "azurerm_kubernetes_cluster_node_pool" "additional_node_pool" {
     "dedicated=nondefault:NoSchedule"
   ]
 
+  temporary_name_for_rotation = "nondefaulttmp"
+
+
 }
 
 
