@@ -440,7 +440,7 @@ module "aks_cluster" {
 # add new node pool for AKS cluster
 
 resource "azurerm_kubernetes_cluster_node_pool" "additional_node_pool" {
-  name                  = "nondefaultnodepool"
+  name                  = "nondefaultnp"
   kubernetes_cluster_id = module.aks_cluster.id
   vm_size               = "Standard_DS2_v2"
   node_count            = 2
