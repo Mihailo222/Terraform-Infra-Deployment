@@ -442,7 +442,7 @@ module "aks_cluster" {
 resource "azurerm_kubernetes_cluster_node_pool" "additional_node_pool" {
   name                  = "nondefaultnp"
   kubernetes_cluster_id = module.aks_cluster.id
-  vm_size               = "Standard_DS2_v2"
+  vm_size               = "Standard_B2s"
   node_count            = 2
   #default mode for this node - user node
 
